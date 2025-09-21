@@ -1,0 +1,20 @@
+let express = require('express')
+let mongoose = require('mongoose')
+const app = express()
+require('dotenv').config()
+const cors = require('cors')
+const { Route } = require('./App/Route')
+app.use(express.json())
+app.use(cors())
+app.use(Route)
+app.use('/uploads/grocery-cat',express.static('uploads/grocery-cat'))
+app.use('/uploads/grocery-product',express.static('uploads/grocery-product'))
+app.use('/uploads/dairy-product',express.static('uploads/dairy-product'))
+app.use('/uploads/tobacco-product',express.static('uploads/tobacco-product'))
+app.use('/uploads/snack-product',express.static('uploads/snack-product'))
+
+mongoose.connect(`mongodb://127.0.0.1:27017/${process.env.DBNAME}`).then(()=>{
+     app.listen('5050',()=>{
+         console.log('Welcome Kundan Your Blinkit Server Start..')
+     })
+})

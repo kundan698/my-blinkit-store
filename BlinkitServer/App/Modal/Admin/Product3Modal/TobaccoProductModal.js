@@ -1,0 +1,52 @@
+let mongoose = require('mongoose')
+let Tobacco_ProductTable = new mongoose.Schema({
+     ProductName:{
+         type:String
+     },
+     ProductDescription:{
+         type:String
+     },
+     ProductShortDescription:{
+         type:String
+     },
+     ProductParentCategory:{
+        type:mongoose.Types.ObjectId,
+        ref:'tobacco-cat'
+     },
+     ProductSubCategory:{
+         type:mongoose.Types.ObjectId,
+         ref:'subcat-tobacco'
+     },
+     ProductImage:{
+        type:String
+     },
+     ProductGallery:{
+         type:Object
+     },
+     ProductPrice:{
+         type:Number
+     },
+     ProductMRP:{
+         type:Number
+     },
+     ProductStock:{
+         type:String
+     },
+     ProductQuantity:{
+         type:Number
+     },
+     ProductDiscount:{
+        type:Number
+     },
+     ProductRatting:{
+         type:Number
+     },
+     ProductStatus:{
+         type:Number
+     }
+
+},{
+     timestamps:true
+})
+let TobaccoProductSchema = mongoose.model('tobacco-product',Tobacco_ProductTable)
+module.exports={TobaccoProductSchema}

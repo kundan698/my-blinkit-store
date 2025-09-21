@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+ 
+  font-family: "fonts", serif;
+  
+}
+ .bdr1{
+   border-bottom: 0.1px solid #ccc;
+ }
+.bdr{
+   border-right: 0.1px solid #ccc;
+   height: 91px;
+   right: -20px;
+}
+.rnd{
+   border-radius: 8px 0px 0px 8px;
+   width: 50px;
+   text-align: center;
+}
+.rnd1{
+   border-radius: 0px 8px 8px 0px;
+}
+.adds{
+   border: 1px solid #0a5b0a;
+   border-radius: 8px;
+   color: #0a5b0a;
+   width: 80px;
+   padding: 5px;
+}
+/* #hvr{
+   overflow: hidden;
+   transition: 0.5s;
+
+}
+#hvr img{
+   transition: 0.5s;
+}
+#hvr img:hover{
+   transform: scale(1.1);
+} */
+ .head{
+   position: sticky !important;
+   top: 0;
+   z-index: 99;
+ }
+ #fonts{
+  font-family: "Inter", serif;
+ }
+ .adds{
+   border:1px solid #0a5b0a;
+   width: 80px;
+   color: #0a5b0a;
+   font-weight: 600;
+   text-transform: uppercase;
+   text-align: center;
+   border-radius: 8px;
+   padding: 5px;
+ }
+ .term{
+   border-bottom: 1px dotted #aaaaaa;
+ }
+ .bld{
+   font-weight: bolder;
+ }
+ .shado{
+   box-shadow: 0px 0px 10px 2px #ccc;
+ }
+ .lft{
+   border-right: 4px solid #0C831F;
+  
+ }
+ .btn1{
+   transition: 0.5s;
+ }
+ .btn1:hover{
+   background-color: #0C831F;
+
+ }
+ #wel{
+  font-family: "Playwrite IE Guides", serif;
+ }
+ .brd{
+   border-bottom: 1px solid #ccc;
+   margin-top: 20px;
+   transition: 0.5s;
+   padding: 10px;
+   height: 100%;
+ }
+ .brd:hover{
+   background-color: #0a5b0a;
+   color: white;
+ }
+ .bbs{
+   border-bottom:4px solid #18ab9d;
+ }
+ .lines{
+   line-height: 15px;
+ }
+ .bgs{
+   transition: 0.5s;
+ }
+ .bgs:hover{
+   background-color: #0a5b0a;
+   color: white;
+ }
+ .effect{
+   height: 1px;
+    width: 80px;
+    left: 20px;
+    position: absolute;
+   background-color: #0a5b0a;
+   transform: scale(0);
+   transition: 0.5s;
+   transform-origin: left;
+   
+ }
+ .eff:hover .effect{
+     transform: scale(1);
+     
+ }
+ .eff:hover{
+   color: #0a0a0a;
+ }
+ 
+
+ #sim h4{
+   line-height: 15px;
+ }
+ #sim p{
+    line-height: 15px;
+ }
+ .ttx::-ms-check{
+   color: #0a5b0a;
+ }
+ .btms{
+   border-bottom: 1px solid #ccc;
+ }
+ .scroll-height{
+  height:300px;
+  scrollbar-color: #f5d835;
+
+}
+::-webkit-scrollbar{
+ width: 15px;
+ 
+}
+::-webkit-scrollbar-track{
+ /* background: linear-gradient(#00808073,#0000ff7b); */
+ background-color: #fcfdfe9b;
+
+}
+::-webkit-scrollbar-thumb{
+  background-color: #2bcbcb;
+  border-radius: 30px;
+  background-clip: content-box;
+  border: 3px solid transparent;
+
+}
+.add{
+   border: 1px solid orange;
+   color: orange;
+   font-weight: 500;
+   text-transform: uppercase;
+   letter-spacing: 1px;
+   font-size: 14px;
+   width: 300px;
+   text-align: center;
+   padding: 10px;
+}
+.shdw{
+   box-shadow: 0px 0px 10px 2px #ccc;
+   margin-bottom: 20px;
+  border-top:2px solid #0C831F;
+  border-right:2px solid #0C831F;
+}
+.place{
+   background-color: #0a5b0a;
+   padding: 15px;
+   color: white;
+   text-align: center;
+   width: 350px;
+   /* display: table;
+   margin: auto; */
+   border-radius: 8px;
+   transition: 0.5s;
+   font-weight: 600;
+   text-transform: uppercase;
+}
+.place:hover{
+   background-color: #a98717;
+   color: white;
+}
+.grn{
+  transition: 0.5s;
+  width: 300px;
+}
+.grn:hover{
+   background-color: transparent;
+   border:1px solid #0C831F;
+   color: #0C831F;
+   width: 350px;
+   padding: 12px;
+   
+   border-radius: 25px;
+}
+
+.bgrr{
+   background: linear-gradient(#00800052,#c3c60acc);
+   color: white;
+}
+.rgt{
+  border-right:5px solid #0C831F;
+}
+.shdw1{
+   box-shadow: 0px 0px 10px 2px #ccc;
+   padding: 20px;
+   border-radius: 8px;
+}
+.grn1{
+   border:1px solid #0a5b0a;
+   border-radius: 4px;
+}
+.blink{
+   box-shadow: 0px 0px 20px 2px #ccc;
+   border-right: 4px solid #e9bc0b;
+}
+.gld{
+   transition: 0.5s;
+}
+.gld:hover{
+   background-color: #0C831F;
+   color: white;
+   border: none;
+   box-shadow: 0px 0px 10px 2px #ccc;
+}
+
+.social{
+   transition: 0.5s;
+}
+.social:hover .tex{
+  color: #0a0a0a !important;
+}
+.social:hover{
+   background-color: transparent;
+   border:1px solid #0a0a0a;
+   
+   
+   transform: rotate(360deg);
+}
+
+.ttxc{
+   color: black;
+}
+ 
